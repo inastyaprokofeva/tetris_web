@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tetris</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Tetris</h1>
+
+  <div class="ui">
+    <div class="left">
+      <div class="toolbar">
+        <button id="pauseBtn" type="button">⏸ Pause</button>
+      </div>
+      <canvas id="game" width="300" height="600"></canvas>
+    </div>
+
+    <div class="right">
+      <div id="score">Score: 0</div>
+      <div id="best">Best: 0</div>
+      <div id="level">Level: 1</div>
+      <div id="lines">Lines: 0</div>
+
+      <div class="panel">
+        <div class="panel-title">Next</div>
+        <canvas id="next" width="120" height="300"></canvas>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Hold (C)</div>
+        <canvas id="hold" width="120" height="120"></canvas>
+      </div>
+
+      <div class="hint">
+        ←/→: move • ↓: soft drop • ↑: rotate • Space: hard drop • C: hold • P: pause
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
